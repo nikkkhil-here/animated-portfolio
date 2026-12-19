@@ -1,5 +1,7 @@
 # Nikhil Nandakumar — Animated Portfolio
 
+**Live:** [animated-portfolio-nine-rho.vercel.app](https://animated-portfolio-nine-rho.vercel.app/)
+
 A scroll-driven road trip through my work: **golden hour → night shift → sunrise**, drawn live in a single `<canvas>`.
 
 This is the animated sibling of my [human model card portfolio](https://ai-engineer-portfolio-ten-kohl.vercel.app/) — same verified story, completely different ride. As you scroll, a hand-drawn hatchback drives across the page, the sun sets, stars come out, the moon rises, and the sky breaks into sunrise by the contact section. The tagline sets the tone: **Still in training. Already shipping.**
@@ -97,6 +99,8 @@ public/
 
 ## Links
 
+- Live site: [animated-portfolio-nine-rho.vercel.app](https://animated-portfolio-nine-rho.vercel.app/)
+- Source: [github.com/nikkkhil-here/animated-portfolio](https://github.com/nikkkhil-here/animated-portfolio)
 - Sister site (human model card): [ai-engineer-portfolio-ten-kohl.vercel.app](https://ai-engineer-portfolio-ten-kohl.vercel.app/)
 - GitHub: [github.com/nikkkhil-here](https://github.com/nikkkhil-here)
 - LinkedIn: [linkedin.com/in/nikhil-nandakumar](https://www.linkedin.com/in/nikhil-nandakumar)
